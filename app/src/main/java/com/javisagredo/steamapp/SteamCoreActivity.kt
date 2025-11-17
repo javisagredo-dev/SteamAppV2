@@ -27,7 +27,7 @@ class SteamCoreActivity : AppCompatActivity() {
 
     // 🔹 TEMPORAL: API Key hardcodeada para testing
     // REEMPLAZA "TU_API_KEY_REAL_AQUÍ" CON TU API KEY REAL DE STEAM
-    private val apiKey = "26D25D513B7E69DDA14052DD6F7599AB"
+    private val apiKey = "TU_API_KEY"
     // private val apiKey = BuildConfig.STEAM_API_KEY // ← Comentada temporalmente
 
     override fun onCreate(savedInstanceState: Bundle?) {
